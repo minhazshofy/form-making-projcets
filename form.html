@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pitha Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        label {
+            display: block;
+            margin: 8px 0 5px;
+            font-weight: bold;
+        }
+
+        input,
+        textarea {
+            margin-bottom: 10px;
+            padding: 5px;
+        }
+
+        fieldset {
+            margin-bottom: 15px;
+            padding: 10px;
+        }
+
+        legend {
+            font-weight: bold;
+        }
+
+        button {
+            padding: 8px 15px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Please fill up the form</h2>
+
+    <form>
+        <!-- Name -->
+        <label for="name">Your Name:</label>
+        <input type="text" id="name" name="name" placeholder="Your Name" required>
+
+        <!-- Email -->
+        <label for="email">Your Email:</label>
+        <input type="email" id="email" name="email" placeholder="Your Email" required>
+
+        <!-- Phone -->
+        <label for="phone">Your Phone:</label>
+        <input type="tel" id="phone" name="phone" placeholder="Your Phone" required>
+
+        <!-- Pick one Pitha -->
+        <fieldset>
+            <legend>Pick One Pitha</legend>
+            <label><input type="radio" name="pitha" value="chitoy"> Chitoy</label>
+            <label><input type="radio" name="pitha" value="vapa"> Vapa</label>
+            <label><input type="radio" name="pitha" value="puri"> Puri</label>
+        </fieldset>
+
+        <!-- Pick one or more Vorta -->
+        <fieldset>
+            <legend>Pick one or more vorta</legend>
+            <label><input type="checkbox" name="vorta" value="sorisa"> Sorisa</label>
+            <label><input type="checkbox" name="vorta" value="shutki"> Shutki</label>
+            <label><input type="checkbox" name="vorta" value="chili"> Chili</label>
+        </fieldset>
+
+        <!-- Special Instruction -->
+        <fieldset>
+            <legend>Special Instruction</legend>
+            <textarea name="instruction" rows="3" cols="40" placeholder="Write here..."></textarea>
+        </fieldset>
+
+        <!-- Submit -->
+        <button type="submit">Submit</button>
+    </form>
+</body>
+
+</html>
